@@ -13,12 +13,12 @@ An interactive Power BI report analysing sales and profit for a retail superstor
 ## Data preparation and model
 The source Excel sheet was split in **Power Query** into a star schema: a `Fact Sales` table with `Dim Customer`, `Dim Product`, `Dim Store` and `Dim Calendar`.
 
-![Data model](images/data_model.png)
+![Data model](images/datamodel.PNG)
 
 ## Dashboards
 
 ### 1. Overview
-![Overview dashboard](images/overview.png)
+![Overview dashboard](images/overview.PNG)
 
 - KPI cards: customers, orders, products, sales and profit
 - Sales by region and profit by city
@@ -27,7 +27,7 @@ The source Excel sheet was split in **Power Query** into a star schema: a `Fact 
 - Slicers: year, category, brand, city and store
 
 ### 2. Time Series
-![Time Series dashboard](images/time_series.png)
+![Time Series dashboard](images/time_series.PNG)
 
 - Current year vs previous year sales
 - Quarter-to-date sales compared with the previous quarter
